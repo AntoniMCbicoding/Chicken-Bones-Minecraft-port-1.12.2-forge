@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Implementation-Title: Chicken Chest Bones
+Implementation-Version: 2.1.0
+Specification-Vendor: andres
+Specification-Title: chicken_chest
+Implementation-Timestamp: 2026-05-24T13:10:44-0600
+Specification-Version: 1
+Implementation-Vendor: andres
+

@@ -1,0 +1,20 @@
+{
+  "cchest.open": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "chicken_chest:open",
+        "stream": false
+      }
+    ]
+  },
+  "cchest.close": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "chicken_chest:close",
+        "stream": false
+      }
+    ]
+  }
+}

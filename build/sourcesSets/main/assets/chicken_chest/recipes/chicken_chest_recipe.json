@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BCB",
+    "BEB",
+    "BRB"
+  ],
+  "key": {
+    "B": {
+      "item": "chicken_chest:chicken_bone"
+    },
+    "C": {
+      "item": "minecraft:diamond_block"
+    },
+    "E": {
+      "item": "minecraft:ender_chest"
+    },
+    "R": {
+      "item": "minecraft:rabbit_foot"
+    }
+  },
+  "result": {
+    "item": "chicken_chest:chicken_chest",
+    "count": 1
+  }
+}
